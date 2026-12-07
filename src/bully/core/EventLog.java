@@ -50,7 +50,10 @@ public final class EventLog {
         history.addLast(line);
         if (history.size() > MAX) history.removeFirst();
         if (file != null) file.println(line);
-        if (live) System.out.println("\r" + line);
+        if (live) {
+            System.out.println("\r" + line);
+            System.out.flush();
+        }
     }
 
     public synchronized List<String> snapshot() {
