@@ -1,0 +1,106 @@
+[14:39:33.211] *** Processo 2 escutando em 0.0.0.0:5000
+[14:39:33.748] *** ELEICAO iniciada por 2 (processo iniciado/retornou a rede)
+[14:39:33.750] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[14:39:33.814] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[14:43:57.925] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[14:44:49.483] *** Processo 1 voltou a responder
+[14:48:17.464] *** ELEICAO iniciada por 2 (iniciada manualmente)
+[14:48:17.465] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[14:48:17.467] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[16:50:06.573] *** Processo 2 escutando em 0.0.0.0:5000
+[16:50:06.766] RECEBIDA ELECTION    remetente=1 destinatario=2
+[16:50:06.768] ENVIADA  OK          remetente=2 destinatario=1
+[16:50:06.768] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[16:50:06.769] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[16:50:06.771] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[16:50:07.083] *** ELEICAO iniciada por 2 (processo iniciado/retornou a rede)
+[16:50:07.083] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[16:50:07.084] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[16:50:18.623] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[16:50:38.700] *** Processo 1 voltou a responder
+[16:50:39.589] RECEBIDA ELECTION    remetente=1 destinatario=2
+[16:50:39.593] ENVIADA  OK          remetente=2 destinatario=1
+[16:50:39.593] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[16:50:39.594] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[16:50:39.596] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[16:51:39.941] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[17:08:25.185] *** Processo 2 escutando em 0.0.0.0:5000
+[17:08:25.698] *** ELEICAO iniciada por 2 (processo iniciado/retornou a rede)
+[17:08:25.700] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[17:08:25.749] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[17:09:33.522] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[17:10:13.216] *** Processo 1 voltou a responder
+[17:10:39.821] RECEBIDA ELECTION    remetente=1 destinatario=2
+[17:10:39.822] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[17:10:39.823] ENVIADA  OK          remetente=2 destinatario=1
+[17:10:39.823] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[17:10:39.828] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[17:13:08.404] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[17:13:23.443] *** Processo 1 voltou a responder
+[17:13:24.101] RECEBIDA ELECTION    remetente=1 destinatario=2
+[17:13:24.102] ENVIADA  OK          remetente=2 destinatario=1
+[17:13:24.103] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[17:13:24.106] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[17:13:24.121] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[17:17:44.264] *** Processo 2 escutando em 0.0.0.0:5000
+[17:17:44.755] RECEBIDA ELECTION    remetente=1 destinatario=2
+[17:17:44.759] ENVIADA  OK          remetente=2 destinatario=1
+[17:17:44.760] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[17:17:44.760] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[17:17:44.764] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[17:17:44.775] *** ELEICAO iniciada por 2 (processo iniciado/retornou a rede)
+[17:17:44.775] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[17:17:44.776] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[17:17:56.318] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[17:18:08.346] *** Processo 1 voltou a responder
+[17:18:08.389] RECEBIDA ELECTION    remetente=1 destinatario=2
+[17:18:08.392] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[17:18:08.398] ENVIADA  OK          remetente=2 destinatario=1
+[17:18:08.398] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[17:18:08.400] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[19:22:25.512] *** Processo 2 escutando em 0.0.0.0:5000
+[19:22:26.020] *** ELEICAO iniciada por 2 (processo iniciado/retornou a rede)
+[19:22:26.021] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[19:22:26.036] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[19:22:27.542] *** Falha de comunicacao com 1 (192.168.1.108:5000): SocketTimeoutException
+[19:22:29.023] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[19:59:18.366] *** Processo 2 escutando em 0.0.0.0:5000
+[19:59:18.882] *** ELEICAO iniciada por 2 (processo iniciado/retornou a rede)
+[19:59:18.885] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[19:59:18.983] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[19:59:34.030] RECEBIDA ELECTION    remetente=1 destinatario=2
+[19:59:34.032] ENVIADA  OK          remetente=2 destinatario=1
+[19:59:34.034] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[19:59:34.035] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[19:59:34.037] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[19:59:43.149] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[20:00:00.540] *** Processo 1 voltou a responder
+[20:00:00.554] RECEBIDA ELECTION    remetente=1 destinatario=2
+[20:00:00.577] ENVIADA  OK          remetente=2 destinatario=1
+[20:00:00.577] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[20:00:00.578] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[20:00:00.588] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[20:00:29.743] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[20:00:35.116] *** Processo 1 voltou a responder
+[20:00:35.129] RECEBIDA ELECTION    remetente=1 destinatario=2
+[20:00:35.166] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[20:00:35.167] ENVIADA  OK          remetente=2 destinatario=1
+[20:00:35.170] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[20:00:35.173] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[20:00:52.812] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[20:01:20.429] *** Processo 1 voltou a responder
+[20:01:20.677] RECEBIDA ELECTION    remetente=1 destinatario=2
+[20:01:20.679] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[20:01:20.679] ENVIADA  OK          remetente=2 destinatario=1
+[20:01:20.681] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[20:01:20.681] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[20:16:42.476] *** Processo 2 escutando em 0.0.0.0:5000
+[20:16:43.000] *** ELEICAO iniciada por 2 (processo iniciado/retornou a rede)
+[20:16:43.005] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[20:16:43.100] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[20:18:26.443] RECEBIDA ELECTION    remetente=1 destinatario=2
+[20:18:26.446] *** ELEICAO iniciada por 2 (ELECTION recebido de 1)
+[20:18:26.446] *** Nenhum processo superior respondeu: processo 2 se declara COORDENADOR
+[20:18:26.447] ENVIADA  OK          remetente=2 destinatario=1
+[20:18:26.449] ENVIADA  COORDINATOR remetente=2 destinatario=1
+[20:18:44.864] *** Processo 1 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)

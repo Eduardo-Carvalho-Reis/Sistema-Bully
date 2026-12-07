@@ -218,3 +218,17 @@ Aumente `timeout.ms`/`connect.timeout.ms` em redes lentas ou Wi-Fi instável (ev
 | `javac` não reconhecido | Só há JRE instalado. Instale um JDK 17+ e abra novo terminal. |
 | `Nao foi possivel abrir a porta` | Outro programa (ou outro processo seu) já usa essa porta. Feche-o ou troque a porta. |
 | Todos aparecem como SUSPEITO (rede real) | IP errado no `peer.N`, firewall bloqueando ou máquinas em redes diferentes. |
+
+## Exemplo: seis processos em duas máquinas
+
+A pasta `config/duas-maquinas/` contém seis configurações prontas: IDs 1–3 na máquina A (`192.168.0.11`, portas 5001–5003) e IDs 4–6 na máquina B (`192.168.0.12`, portas 5004–5006). **Troque os IPs de exemplo pelos endereços reais** nas seis configurações antes de executar. Cada arquivo lista os seis participantes; mantenha essa lista igual em todos.
+
+Em cada máquina, abra três terminais na pasta do projeto. Na máquina A rode:
+
+```
+java -cp out bully.Main config/duas-maquinas/processo1.properties
+java -cp out bully.Main config/duas-maquinas/processo2.properties
+java -cp out bully.Main config/duas-maquinas/processo3.properties
+```
+
+Na máquina B rode `processo4.properties`, `processo5.properties` e `processo6.properties`. Libere no firewall TCP as portas 5001 a 5006. Com os seis processos ativos, o ID 6 deve ser eleito coordenador. Compile primeiro conforme a seção 3.
