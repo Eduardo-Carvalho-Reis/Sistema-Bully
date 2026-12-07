@@ -1,129 +1,85 @@
-[19:36:31.486] *** Processo 1 escutando em 0.0.0.0:5000
-[19:36:32.006] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:36:32.088] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:36:33.611] *** Falha de comunicacao com 2 (192.168.56.1:5000): SocketTimeoutException
-[19:36:33.622] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
-[19:36:33.627] ENVIADA  COORDINATOR remetente=1 destinatario=2
-[19:36:35.010] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:36:35.133] *** Falha de comunicacao com 2 (192.168.56.1:5000): SocketTimeoutException
-[19:38:13.038] *** Processo 1 escutando em 0.0.0.0:5000
-[19:38:13.585] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:38:13.699] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:38:15.225] *** Falha de comunicacao com 2 (10.12.1.241:5000): SocketTimeoutException
-[19:38:15.256] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
-[19:38:15.263] ENVIADA  COORDINATOR remetente=1 destinatario=2
-[19:38:16.560] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:38:16.770] *** Falha de comunicacao com 2 (10.12.1.241:5000): SocketTimeoutException
-[19:41:25.226] *** Processo 2 voltou a responder
-[19:42:51.578] *** Processo 1 escutando em 0.0.0.0:5000
-[19:42:52.096] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:42:52.221] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:42:52.287] RECEBIDA OK          remetente=2 destinatario=1
-[19:42:52.289] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
-[19:42:58.291] *** COORDINATOR nao chegou no prazo; reiniciando eleicao
-[19:42:58.292] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:42:58.293] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:42:58.302] RECEBIDA OK          remetente=2 destinatario=1
-[19:42:58.304] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
-[19:43:04.306] *** COORDINATOR nao chegou no prazo; reiniciando eleicao
-[19:43:04.306] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:43:04.309] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:43:04.343] RECEBIDA OK          remetente=2 destinatario=1
-[19:43:04.345] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
-[19:43:10.347] *** COORDINATOR nao chegou no prazo; reiniciando eleicao
-[19:43:10.350] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:43:10.361] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:43:10.373] RECEBIDA OK          remetente=2 destinatario=1
-[19:43:10.377] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
-[19:43:15.060] RECEBIDA COORDINATOR remetente=2 destinatario=1
-[19:43:15.078] *** Novo coordenador reconhecido: processo 2
-[19:43:46.973] *** Processo 1 escutando em 0.0.0.0:5000
-[19:43:47.509] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:43:47.574] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:43:47.595] RECEBIDA OK          remetente=2 destinatario=1
-[19:43:47.597] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
-[19:43:47.598] RECEBIDA COORDINATOR remetente=2 destinatario=1
-[19:43:47.599] *** Novo coordenador reconhecido: processo 2
-[19:45:25.320] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:45:25.330] *** Coordenador 2 nao responde (suspeito de falha)
-[19:45:25.332] *** ELEICAO iniciada por 1 (coordenador 2 suspeito de falha)
-[19:45:25.347] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:45:25.358] *** Falha de comunicacao com 2 (10.12.1.241:5000): NoRouteToHostException
-[19:45:25.358] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
-[19:45:25.360] ENVIADA  COORDINATOR remetente=1 destinatario=2
-[19:45:25.362] *** Falha de comunicacao com 2 (10.12.1.241:5000): NoRouteToHostException
-[19:45:39.844] *** Processo 2 voltou a responder
-[19:46:03.933] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:46:36.406] *** Processo 2 voltou a responder
-[19:47:28.649] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:47:58.709] *** Processo 2 voltou a responder
-[19:48:04.787] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:48:10.079] *** Processo 2 voltou a responder
-[19:49:29.580] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:50:01.171] *** Processo 2 voltou a responder
-[19:50:44.283] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:51:01.350] *** Processo 2 voltou a responder
-[19:51:01.675] RECEBIDA COORDINATOR remetente=2 destinatario=1
-[19:51:01.675] *** Novo coordenador reconhecido: processo 2
-[19:51:22.393] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:51:22.394] *** Coordenador 2 nao responde (suspeito de falha)
-[19:51:22.394] *** ELEICAO iniciada por 1 (coordenador 2 suspeito de falha)
-[19:51:22.396] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:51:23.902] *** Falha de comunicacao com 2 (10.12.1.241:5000): SocketTimeoutException
-[19:51:23.904] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
-[19:51:23.905] ENVIADA  COORDINATOR remetente=1 destinatario=2
-[19:51:25.407] *** Falha de comunicacao com 2 (10.12.1.241:5000): SocketTimeoutException
-[19:52:23.970] *** Processo 2 voltou a responder
-[19:52:30.978] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:52:36.488] *** Processo 2 voltou a responder
-[19:53:06.618] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:53:16.141] *** Processo 2 voltou a responder
-[19:53:30.965] *** Processo 1 escutando em 0.0.0.0:5000
-[19:53:31.486] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:53:31.588] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:53:31.608] RECEBIDA OK          remetente=2 destinatario=1
-[19:53:31.609] RECEBIDA COORDINATOR remetente=2 destinatario=1
-[19:53:31.609] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
-[19:53:31.611] *** Novo coordenador reconhecido: processo 2
-[19:55:06.364] *** Processo 1 escutando em 0.0.0.0:5000
-[19:55:06.919] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:55:07.012] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:55:07.081] RECEBIDA ELECTION    remetente=1 destinatario=2
-[19:55:07.102] *** Falha de comunicacao com 2 (10.12.3.134:5000): IOException
-[19:55:07.107] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
-[19:55:07.112] ENVIADA  COORDINATOR remetente=1 destinatario=2
-[19:55:07.115] RECEBIDA COORDINATOR remetente=1 destinatario=2
-[19:55:07.117] *** Novo coordenador reconhecido: processo 1
-[19:57:27.205] *** Processo 1 escutando em 0.0.0.0:5000
-[19:57:27.728] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
-[19:57:27.821] ENVIADA  ELECTION    remetente=1 destinatario=2
-[19:57:27.821] ENVIADA  ELECTION    remetente=1 destinatario=3
-[19:57:27.822] ENVIADA  ELECTION    remetente=1 destinatario=4
-[19:57:29.348] *** Falha de comunicacao com 3 (192.168.0.13:5000): SocketTimeoutException
-[19:57:29.348] *** Falha de comunicacao com 2 (192.168.0.12:5000): SocketTimeoutException
-[19:57:29.349] *** Falha de comunicacao com 4 (192.168.0.14:5000): SocketTimeoutException
-[19:57:29.351] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
-[19:57:29.353] ENVIADA  COORDINATOR remetente=1 destinatario=3
-[19:57:29.353] ENVIADA  COORDINATOR remetente=1 destinatario=2
-[19:57:29.354] ENVIADA  COORDINATOR remetente=1 destinatario=4
-[19:57:30.743] *** Processo 3 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:57:30.747] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:57:30.748] *** Processo 4 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
-[19:57:30.854] *** Falha de comunicacao com 3 (192.168.0.13:5000): SocketTimeoutException
-[19:57:30.857] *** Falha de comunicacao com 2 (192.168.0.12:5000): SocketTimeoutException
-[19:57:30.858] *** Falha de comunicacao com 4 (192.168.0.14:5000): SocketTimeoutException
-[19:59:05.725] RECEBIDA ELECTION    remetente=1 destinatario=2
-[19:59:05.749] RECEBIDA COORDINATOR remetente=1 destinatario=2
-[19:59:05.755] *** Novo coordenador reconhecido: processo 1
-[19:59:07.200] RECEBIDA ELECTION    remetente=1 destinatario=2
-[19:59:07.219] RECEBIDA COORDINATOR remetente=1 destinatario=2
-[19:59:07.223] *** Novo coordenador reconhecido: processo 1
-[19:59:09.206] RECEBIDA ELECTION    remetente=1 destinatario=2
-[19:59:09.214] RECEBIDA COORDINATOR remetente=1 destinatario=2
-[19:59:09.214] *** Novo coordenador reconhecido: processo 1
-[19:59:11.213] RECEBIDA ELECTION    remetente=1 destinatario=2
-[19:59:13.104] RECEBIDA COORDINATOR remetente=1 destinatario=2
-[19:59:13.105] *** Novo coordenador reconhecido: processo 1
-[19:59:13.219] RECEBIDA ELECTION    remetente=1 destinatario=2
-[19:59:13.228] RECEBIDA COORDINATOR remetente=1 destinatario=2
-[19:59:13.230] *** Novo coordenador reconhecido: processo 1
+[16:49:46.659] *** Processo 1 escutando em 0.0.0.0:5000
+[16:49:47.174] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
+[16:49:47.184] ENVIADA  ELECTION    remetente=1 destinatario=2
+[16:49:48.698] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[16:49:48.699] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
+[16:49:48.700] ENVIADA  COORDINATOR remetente=1 destinatario=2
+[16:49:50.174] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[16:49:50.203] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[16:49:59.234] *** Processo 2 voltou a responder
+[16:49:59.234] *** Processo superior 2 voltou a responder; iniciando nova eleicao
+[16:49:59.235] *** ELEICAO iniciada por 1 (processo superior 2 voltou a responder)
+[16:49:59.237] ENVIADA  ELECTION    remetente=1 destinatario=2
+[16:49:59.254] RECEBIDA OK          remetente=2 destinatario=1
+[16:49:59.254] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
+[16:49:59.261] RECEBIDA COORDINATOR remetente=2 destinatario=1
+[16:49:59.262] *** Novo coordenador reconhecido: processo 2
+[16:49:59.570] RECEBIDA COORDINATOR remetente=2 destinatario=1
+[16:49:59.571] *** Novo coordenador reconhecido: processo 2
+[16:50:12.464] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[16:50:12.464] *** Coordenador 2 nao responde (suspeito de falha)
+[16:50:12.465] *** ELEICAO iniciada por 1 (coordenador 2 suspeito de falha)
+[16:50:12.467] ENVIADA  ELECTION    remetente=1 destinatario=2
+[16:50:13.972] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[16:50:13.972] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
+[16:50:13.973] ENVIADA  COORDINATOR remetente=1 destinatario=2
+[16:50:15.479] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[16:50:31.176] *** Processo 2 voltou a responder
+[16:50:32.068] *** Processo superior 2 voltou a responder; iniciando nova eleicao
+[16:50:32.068] *** ELEICAO iniciada por 1 (processo superior 2 voltou a responder)
+[16:50:32.069] ENVIADA  ELECTION    remetente=1 destinatario=2
+[16:50:32.079] RECEBIDA OK          remetente=2 destinatario=1
+[16:50:32.079] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
+[16:50:32.086] RECEBIDA COORDINATOR remetente=2 destinatario=1
+[16:50:32.086] *** Novo coordenador reconhecido: processo 2
+[17:06:43.407] *** Processo 1 escutando em 0.0.0.0:5000
+[17:06:43.920] *** ELEICAO iniciada por 1 (processo iniciado/retornou a rede)
+[17:06:43.931] ENVIADA  ELECTION    remetente=1 destinatario=2
+[17:06:45.448] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[17:06:45.449] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
+[17:06:45.450] ENVIADA  COORDINATOR remetente=1 destinatario=2
+[17:06:46.925] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[17:06:46.954] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[17:08:17.926] *** Processo 2 voltou a responder
+[17:08:42.584] RECEBIDA COORDINATOR remetente=2 destinatario=1
+[17:08:42.584] *** Novo coordenador reconhecido: processo 2
+[17:09:28.545] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[17:09:28.545] *** Coordenador 2 nao responde (suspeito de falha)
+[17:09:28.545] *** ELEICAO iniciada por 1 (coordenador 2 suspeito de falha)
+[17:09:28.546] ENVIADA  ELECTION    remetente=1 destinatario=2
+[17:09:30.057] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[17:09:30.057] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
+[17:09:30.057] ENVIADA  COORDINATOR remetente=1 destinatario=2
+[17:09:31.564] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[17:10:05.721] *** Processo 2 voltou a responder
+[17:10:32.286] *** Processo superior 2 voltou a responder; iniciando nova eleicao
+[17:10:32.286] *** ELEICAO iniciada por 1 (processo superior 2 voltou a responder)
+[17:10:32.287] ENVIADA  ELECTION    remetente=1 destinatario=2
+[17:10:32.329] RECEBIDA OK          remetente=2 destinatario=1
+[17:10:32.330] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
+[17:10:32.336] RECEBIDA COORDINATOR remetente=2 destinatario=1
+[17:10:32.336] *** Novo coordenador reconhecido: processo 2
+[17:13:03.370] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[17:13:04.033] *** Coordenador 2 nao responde (suspeito de falha)
+[17:13:04.033] *** ELEICAO iniciada por 1 (coordenador 2 suspeito de falha)
+[17:13:04.034] ENVIADA  ELECTION    remetente=1 destinatario=2
+[17:13:05.546] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[17:13:05.546] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
+[17:13:05.546] ENVIADA  COORDINATOR remetente=1 destinatario=2
+[17:13:07.058] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[17:13:15.950] *** Processo 2 voltou a responder
+[17:13:16.603] *** Processo superior 2 voltou a responder; iniciando nova eleicao
+[17:13:16.604] *** ELEICAO iniciada por 1 (processo superior 2 voltou a responder)
+[17:13:16.604] ENVIADA  ELECTION    remetente=1 destinatario=2
+[17:13:16.611] RECEBIDA OK          remetente=2 destinatario=1
+[17:13:16.611] *** Recebeu OK de processo superior; aguardando COORDINATOR por 6000 ms
+[17:13:16.655] RECEBIDA COORDINATOR remetente=2 destinatario=1
+[17:13:16.655] *** Novo coordenador reconhecido: processo 2
+[17:13:52.229] *** Processo 2 marcado como SUSPEITO (2 falhas consecutivas; pode ser falha de rede, nao necessariamente queda)
+[17:13:52.229] *** Coordenador 2 nao responde (suspeito de falha)
+[17:13:52.229] *** ELEICAO iniciada por 1 (coordenador 2 suspeito de falha)
+[17:13:52.230] ENVIADA  ELECTION    remetente=1 destinatario=2
+[17:13:53.738] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
+[17:13:53.738] *** Nenhum processo superior respondeu: processo 1 se declara COORDENADOR
+[17:13:53.739] ENVIADA  COORDINATOR remetente=1 destinatario=2
+[17:13:55.246] *** Falha de comunicacao com 2 (192.168.1.101:5000): SocketTimeoutException
