@@ -207,6 +207,18 @@ public final class BullyNode {
             startElection("coordenador " + c + " suspeito de falha");
         } else if (c < cfg.id) {
             startElection("existe coordenador com ID menor (" + c + ")");
+        } else if (c == cfg.id && state == NodeState.COORDINATOR) {
+            // Se um processo de ID maior voltar a responder após uma partição
+            // de rede, o coordenador menor precisa iniciar uma nova eleição.
+            // Sem isso, os dois lados poderiam continuar acreditando que são
+            // coordenadores até uma eleição manual ou reinicialização.
+            for (int higher : cfg.higherIds()) {
+                if (status.get(higher) == PeerStatus.ACTIVE) {
+                    log.info("Processo superior " + higher + " voltou a responder; iniciando nova eleicao");
+                    startElection("processo superior " + higher + " voltou a responder");
+                    return;
+                }
+            }
         }
     }
 
